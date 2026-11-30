@@ -1,4 +1,4 @@
-Análise de Lucratividade - Vitrini Pinturas BG
+📊 Análise de Lucratividade - Vitrini Pinturas BG
 
 > Transformei dados reais da minha empresa de pintura em decisão de negócio com Python.
 
