@@ -4,13 +4,13 @@ Análise de Lucratividade - Vitrini Pinturas BG
 
 ![Dashboard](dashboard.png)
 
-### ❓ O Problema
+###  O Problema
 Eu trabalhava muito, mas não sabia qual serviço realmente dava lucro: pintura, reboco ou reforma?
 
-### ✅ A Solução
+###  A Solução
 Analisei 30 orçamentos reais com Python, Pandas e Matplotlib.
 
-### 📈 Principais Descobertas
+###  Principais Descobertas
 | Serviço | Lucro Total | Margem Média |
 | :--- | :--- | :--- |
 | Pintura Residencial | R$ 30.900 | 57,7% |
@@ -22,8 +22,3 @@ Analisei 30 orçamentos reais com Python, Pandas e Matplotlib.
 
 ### 🛠️ Tecnologias
 Python | Pandas | Matplotlib | Power BI | Excel
-
-### 🚀 Como rodar
-```bash
-pip install pandas matplotlib
-python analise.py
